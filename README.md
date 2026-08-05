@@ -241,38 +241,6 @@ PredictX-AI/
 
 ---
 
-# 📷 Dashboard Preview
-
-## Home Dashboard
-
-> *(Add Screenshot Here)*
-
----
-
-## Prediction Dashboard
-
-> *(Add Screenshot Here)*
-
----
-
-## SHAP Explainability
-
-> *(Add Screenshot Here)*
-
----
-
-## Feature Importance
-
-> *(Add Screenshot Here)*
-
----
-
-## Confusion Matrix
-
-> *(Add Screenshot Here)*
-
----
-
 # 🚀 Installation
 
 Clone the repository
